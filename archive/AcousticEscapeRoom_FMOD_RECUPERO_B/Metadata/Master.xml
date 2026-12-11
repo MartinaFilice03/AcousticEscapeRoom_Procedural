@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="MixerMaster" id="{5d34c3fb-b0f7-4cec-b9f5-9069dc4d0e4e}">
+		<property name="name">
+			<value>Master Bus</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{3e069ea8-0044-40a5-969f-22506f3a2e9e}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{b4311355-8b03-4fd7-9b2a-39ecb2f3091d}</destination>
+		</relationship>
+		<relationship name="mixer">
+			<destination>{93c7362c-a063-4ccb-a1c1-407c66d6884d}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{3e069ea8-0044-40a5-969f-22506f3a2e9e}">
+		<relationship name="effects">
+			<destination>{c10ac998-40b0-4ce1-be56-bf7386f454c0}</destination>
+			<destination>{b32b5b94-3401-43a3-965d-71f5f6541cd5}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{b4311355-8b03-4fd7-9b2a-39ecb2f3091d}">
+		<property name="overridingOutputFormat">
+			<value>2</value>
+		</property>
+	</object>
+	<object class="PluginEffect" id="{c10ac998-40b0-4ce1-be56-bf7386f454c0}">
+		<relationship name="plugin">
+			<destination>{41c4f1ba-0a38-45ff-9716-b63152bebeca}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{b32b5b94-3401-43a3-965d-71f5f6541cd5}" />
+	<object class="Plugin" id="{41c4f1ba-0a38-45ff-9716-b63152bebeca}">
+		<property name="identifier">
+			<value>MetaXRAudio Reflections</value>
+		</property>
+		<relationship name="pluginParameters">
+			<destination>{2127e3f6-8a28-41b0-af61-0e6dd2a3424a}</destination>
+			<destination>{bdcf8f5c-ed92-4b08-9931-25c6d0b8e4e1}</destination>
+			<destination>{61e29e23-9f44-40f4-b30e-23440c99ab0b}</destination>
+			<destination>{b6dac03b-80cd-4de1-9120-2f24605fc697}</destination>
+			<destination>{88c58934-5d46-459c-aa86-8f4ae0fa127b}</destination>
+			<destination>{ca4c3989-acf4-422b-8766-b5a8713a6d12}</destination>
+			<destination>{3fe91f86-b3eb-4472-bf9a-c733db0bca24}</destination>
+			<destination>{aac285b3-60b8-4d18-b8ab-41042bdf199d}</destination>
+		</relationship>
+	</object>
+	<object class="BoolPluginParameter" id="{2127e3f6-8a28-41b0-af61-0e6dd2a3424a}">
+		<property name="name">
+			<value>Early Refl.</value>
+		</property>
+		<property name="value">
+			<value>true</value>
+		</property>
+	</object>
+	<object class="BoolPluginParameter" id="{bdcf8f5c-ed92-4b08-9931-25c6d0b8e4e1}">
+		<property name="name">
+			<value>Reverb Enabled</value>
+		</property>
+		<property name="value">
+			<value>true</value>
+		</property>
+	</object>
+	<object class="DataPluginParameter" id="{61e29e23-9f44-40f4-b30e-23440c99ab0b}">
+		<property name="name">
+			<value>Overall Gain</value>
+		</property>
+		<property name="value" />
+		<property name="dataType">
+			<value>-1</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{b6dac03b-80cd-4de1-9120-2f24605fc697}">
+		<property name="name">
+			<value>Reverb Level</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,-60.000000)(1.000000,20.000000)}</value>
+		</property>
+	</object>
+	<object class="IntPluginParameter" id="{88c58934-5d46-459c-aa86-8f4ae0fa127b}">
+		<property name="name">
+			<value>Voice Limit</value>
+		</property>
+		<property name="value">
+			<value>64</value>
+		</property>
+		<property name="minimumValue">
+			<value>1</value>
+		</property>
+		<property name="maximumValue">
+			<value>1024</value>
+		</property>
+	</object>
+	<object class="BoolPluginParameter" id="{ca4c3989-acf4-422b-8766-b5a8713a6d12}">
+		<property name="name">
+			<value>Editor Bypass</value>
+		</property>
+		<property name="value">
+			<value>false</value>
+		</property>
+	</object>
+	<object class="BoolPluginParameter" id="{3fe91f86-b3eb-4472-bf9a-c733db0bca24}">
+		<property name="name">
+			<value>Source Pri.</value>
+		</property>
+		<property name="value">
+			<value>false</value>
+		</property>
+	</object>
+	<object class="IntPluginParameter" id="{aac285b3-60b8-4d18-b8ab-41042bdf199d}">
+		<property name="name">
+			<value>Num Priority</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="minimumValue">
+			<value>0</value>
+		</property>
+		<property name="maximumValue">
+			<value>1024</value>
+		</property>
+	</object>
+</objects>

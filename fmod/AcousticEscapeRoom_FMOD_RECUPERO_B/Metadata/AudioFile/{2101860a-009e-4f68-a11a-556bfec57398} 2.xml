@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="AudioFile" id="{2101860a-009e-4f68-a11a-556bfec57398}">
+		<property name="assetPath">
+			<value>Radio_Codice.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>15.552</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{9b451cbb-467f-409c-a059-0d95f93563b7}</destination>
+		</relationship>
+	</object>
+</objects>

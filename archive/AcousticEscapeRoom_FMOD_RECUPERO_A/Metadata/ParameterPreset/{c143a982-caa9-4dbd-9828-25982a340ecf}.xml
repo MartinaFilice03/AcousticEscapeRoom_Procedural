@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="ParameterPreset" id="{c143a982-caa9-4dbd-9828-25982a340ecf}">
+		<property name="name">
+			<value>AperturaArmadio</value>
+		</property>
+		<relationship name="folder">
+			<destination>{1f1a138c-ef91-406b-97c3-abed378c7666}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2938559c-a1e4-4573-bcae-cb1c2de447f8}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2938559c-a1e4-4573-bcae-cb1c2de447f8}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>

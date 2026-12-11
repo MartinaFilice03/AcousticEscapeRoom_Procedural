@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.04.00">
+	<object class="ParameterPreset" id="{c1cbe3ef-4634-45d0-8960-f139fe0f916f}">
+		<property name="name">
+			<value>RegimeMotore</value>
+		</property>
+		<relationship name="folder">
+			<destination>{1f1a138c-ef91-406b-97c3-abed378c7666}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{95103cda-0fc5-4154-b992-5301019287b8}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{95103cda-0fc5-4154-b992-5301019287b8}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

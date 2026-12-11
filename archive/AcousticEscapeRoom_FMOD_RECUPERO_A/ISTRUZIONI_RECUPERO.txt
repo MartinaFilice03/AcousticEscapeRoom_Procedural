@@ -1,0 +1,32 @@
+COPIA DI RECUPERO FMOD - Acoustic Escape Room
+
+Questa copia e stata costruita a partire dallo ZIP originale caricato.
+Non sostituisce il tuo progetto Unity o il progetto FMOD originale.
+
+Modifiche apportate:
+- Conservati i file XML degli eventi con gli STESSI GUID:
+  Ronzio_Armadietto: {07231246-ae60-405b-aca1-3f8235735d73}
+  Passi_Giocatore:    {b004105c-d941-44e5-bec2-c550b06334b4}
+- Consolidate due Bank aventi entrambe nome AcousticEscapeRoom_SFX in una sola Bank.
+  La relazione della Bank nell'evento Passi_Giocatore punta ora alla Bank del ronzio.
+- Rimossi soltanto i dati temporanei .cache, .user, .unsaved.
+- I file Meta XR sono preservati nella cartella _PLUGIN_META_XR_BACKUP
+  invece che in Plugins per effettuare il primo avvio SENZA il plugin.
+- Conservati WAV, Build e gli altri Metadata originali.
+
+COME PROVARE SU MAC:
+1. Chiudi FMOD Studio e Unity.
+2. Estrai questo ZIP in una cartella LOCALE non sincronizzata da iCloud, per esempio
+   /Users/<utente>/ProgettiAudioLocali/
+3. Apri AcousticEscapeRoom_FMOD_RECUPERO.fspro dentro la cartella estratta.
+4. Vai su Events, cancella ogni ricerca e verifica Ronzio_Armadietto e Passi_Giocatore.
+5. Se entrambi appaiono, fai subito una copia di questa cartella e SOLO DOPO valuta
+   di salvare/buildare, perche la compilazione potrebbe modificare le Banks.
+6. Non collegare ancora questa copia a Unity; Unity continua a usare le Banks originali.
+
+Se gli eventi non compaiono neppure qui, e necessario diagnosticare FMOD Studio
+sul Mac (versione 2.04.00 e log). Questa copia non e stata avviata in FMOD Studio,
+perche l'ambiente che ha generato il file non dispone di FMOD per macOS.
+
+Non reinserire Meta XR prima di aver verificato gli eventi. Se poi ti serve, ripristina
+i tre file nella cartella Plugins dal backup presente in questo ZIP.
