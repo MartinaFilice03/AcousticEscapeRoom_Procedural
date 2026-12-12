@@ -29,14 +29,11 @@ Configurazioni audio confrontate:
 
 ## Struttura del repository
 
-- `Presentation/` — Materiali di presentazione del progetto
 - `Unity/AcousticEscapeRoomA/` — Progetto Unity, scene, script, risorse e bank in `Assets/StreamingAssets/`
-- `archive/AcousticEscapeRoom_FMOD_RECUPERO_A/` — Archivio/metadati FMOD Studio
-- `fmod/` — Progetto ed eventi FMOD Studio
+- `fmod/AcousticEscapeRoom_FMOD_RECUPERO_A/` — Progetto ed eventi FMOD Studio
 - `plugdata/` — Patch e materiali di sintesi procedurale realizzati con PlugData
 - `.gitignore` — Regole di esclusione Git (incluso `fmod_editor.log`)
-- `README.md` — Documentazione generale del repository
-- `ReportProceduralMartina.pdf` — Relazione di progetto e valutazione sperimentale
+- `README.md` — Documentazione generale del repository. 
 
 ## Requisiti ed esecuzione
 
